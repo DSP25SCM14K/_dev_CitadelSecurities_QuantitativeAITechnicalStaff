@@ -1,13 +1,18 @@
-# Dev Kumar — Quantitative AI & Technical Staff Portfolio
+# _dev_CitadelSecurities_QuantitativeAITechnicalStaff
 
-A responsive, static portfolio presenting quantitative AI systems, market-data research infrastructure, and measured trading outcomes.
+Portfolio for Dev Kumar, tailored to the **Quantitative AI Technical Staff** role at **Citadel Securities**. Includes all **15 experience bullets** extracted from the supplied resume, all supplied project source links, and demos only for projects where the user provided a demo URL. Email is taken from the resume heading: `devpatna2017@gmail.com`. LinkedIn and a footer are omitted.
 
-## Local preview
+## Role and company research
 
-Open `index.html` in a browser or serve this directory with any static HTTP server.
+Citadel Securities describes quantitative research as an intersection of statistical inference, large-scale computing, market microstructure, AI and machine learning. The current official careers listing includes Quantitative AI Technical Staff. The attached resume evidence maps closely to that research-engineering boundary: large-scale market data, distributed model training, careful validation, experiment reproducibility, and a low-latency route from prediction to trading decisions.
 
-## Deploy
+**Resume evidence:** experience details and metrics on the site are from the supplied resume and have not been independently verified.
 
-GitHub Pages is deployed from the `main` branch with the workflow in `.github/workflows/deploy.yml`.
+## Sources
 
-Portfolio: https://dsp25scm14k.github.io/_dev_CitadelSecurities_QuantitativeAITechnicalStaff/
+- [Role / current careers listing](https://www.citadelsecurities.com/careers/open-opportunities/)
+- [Company role and technology context](https://www.citadelsecurities.com/careers/quantitative-research/)
+
+## Publish
+
+GitHub Actions deploys this static site to GitHub Pages on pushes to `main`.
